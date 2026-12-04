@@ -11,7 +11,7 @@ categories:
     进入“*Workers KV*”，点击“*创建 KV 命名空间*”，输入空间名称，点击“*创建*”
 
 2. **创建 Worker**：
-    复制[链接内]((./cf_nav_worker_js.html)的代码，粘贴进 Worker 编辑器，点击"*部署*"。
+    复制[链接内](https://blog.sphinuxllx.xyz/2026/12/05/cf-nav-worker-js/)的代码，粘贴进 Worker 编辑器，点击"*部署*"。
 
 3. **绑定 KV 命名空间**：
     进入 *Workers 和 Pages* → 选中你的 Worker 名称 
